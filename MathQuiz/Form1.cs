@@ -90,10 +90,7 @@ namespace MathQuiz
             StartTheQuiz();
             startButton.Enabled = false;
         }
-        /// <summary>
-        /// Check the answers to see if the user got everything right.
-        /// </summary>
-        /// <returns>True if the answer's correct, false otherwise.</returns>
+
         private bool CheckTheAnswer()
         {
             if ((addend1 + addend2 == (int)sum.Value) && (minuend - subtrahend == (int)difference.Value) && (multiplicand * multiplier == (int)product.Value) && (dividend / divisor == (int)quotient.Value))
